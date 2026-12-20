@@ -14,7 +14,8 @@ print('a')
 ```
 
 ## Output
-screenshots/Question-3.png
+<img width="760" height="266" alt="image" src="https://github.com/user-attachments/assets/cb6408bc-4467-4bf4-8761-2a999c04caf5" />
+
 
 ## Result
 Thus the Python program to print character literals was executed successfully and the output is verified.
